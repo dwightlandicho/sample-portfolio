@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dwight Amiel Landicho — Virtual Assistant & GoHighLevel Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0F1117;
+    --paper: #F7F5F0;
+    --cream: #EDE9E0;
+    --sage: #7A9E87;
+    --sage-dark: #4F7460;
+    --warm: #C4865A;
+    --warm-light: #F0D5BE;
+    --muted: #6B6B6B;
+    --border: #D8D3C8;
+    --white: #FFFFFF;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.2rem 4rem;
+    background: rgba(247,245,240,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    transition: padding 0.3s;
+  }
+  .nav-logo {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+  .nav-links a {
+    font-size: 0.82rem; font-weight: 500; letter-spacing: 0.08em;
+    text-transform: uppercase; text-decoration: none;
+    color: var(--muted); transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--ink); }
+  .nav-cta {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.75rem; font-weight: 700;
+    letter-spacing: 0.05em; text-transform: uppercase;
+    padding: 0.55rem 1.4rem;
+    background: var(--ink); color: var(--paper);
+    border: none; cursor: pointer; text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+  }
+  .nav-cta:hover { background: var(--sage-dark); }
+
+  /* ── SECTIONS ── */
+  section { padding: 7rem 4rem; }
+  .container { max-width: 1140px; margin: 0 auto; }
+
+  /* ── HERO ── */
+  #home {
+    min-height: 100vh;
+    display: flex; align-items: center;
+    padding-top: 8rem;
+    background: var(--ink);
+    position: relative; overflow: hidden;
+  }
+  .hero-bg-text {
+    position: absolute; top: 50%; left: -2rem;
+    transform: translateY(-50%);
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(8rem, 18vw, 22rem);
+    color: rgba(255,255,255,0.03);
+    white-space: nowrap;
+    pointer-events: none; user-select: none;
+    letter-spacing: -0.02em;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem; align-items: center;
+    max-width: 1140px; margin: 0 auto;
+    position: relative; z-index: 1;
+  }
+  .hero-eyebrow {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.75rem; font-weight: 700;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--sage);
+    display: flex; align-items: center; gap: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+  .hero-eyebrow::before {
+    content: ''; display: block;
+    width: 2rem; height: 1px;
+    background: var(--sage);
+  }
+  h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(3.2rem, 6vw, 5.5rem);
+    line-height: 1.05;
+    color: var(--paper);
+    letter-spacing: -0.02em;
+    margin-bottom: 1.5rem;
+  }
+  h1 em {
+    font-style: italic;
+    color: var(--warm);
+  }
+  .hero-desc {
+    font-size: 1rem; font-weight: 300;
+    color: rgba(247,245,240,0.65);
+    max-width: 420px;
+    line-height: 1.75;
+    margin-bottom: 2.5rem;
+  }
+  .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .btn-primary {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.78rem; font-weight: 700;
+    letter-spacing: 0.06em; text-transform: uppercase;
+    padding: 0.9rem 2rem;
+    background: var(--sage); color: var(--white);
+    border: none; cursor: pointer; text-decoration: none;
+    transition: background 0.2s, transform 0.15s;
+    display: inline-block;
+  }
+  .btn-primary:hover { background: var(--sage-dark); transform: translateY(-1px); }
+  .btn-secondary {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.78rem; font-weight: 700;
+    letter-spacing: 0.06em; text-transform: uppercase;
+    padding: 0.9rem 2rem;
+    background: transparent; color: var(--paper);
+    border: 1px solid rgba(247,245,240,0.3);
+    cursor: pointer; text-decoration: none;
+    transition: border-color 0.2s, color 0.2s;
+    display: inline-block;
+  }
+  .btn-secondary:hover { border-color: var(--paper); }
+  .hero-right {
+    display: flex; flex-direction: column;
+    gap: 1.5rem;
+  }
+  .hero-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    padding: 1.5rem 1.75rem;
+    position: relative;
+  }
+  .hero-card-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.65rem; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--sage);
+    margin-bottom: 0.5rem;
+  }
+  .hero-card-value {
+    font-size: 0.95rem; color: var(--paper); font-weight: 400;
+  }
+  .hero-tags {
+    display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.75rem;
+  }
+  .tag {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.65rem; letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.75rem;
+    border: 1px solid rgba(122,158,135,0.5);
+    color: var(--sage);
+  }
+  .hero-status {
+    display: flex; align-items: center; gap: 0.6rem;
+    font-size: 0.82rem; color: rgba(247,245,240,0.5);
+  }
+  .status-dot {
+    width: 7px; height: 7px; border-radius: 50%;
+    background: var(--sage);
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+  }
+
+  /* ── SECTION LABELS ── */
+  .section-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.72rem; font-weight: 700;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--sage-dark);
+    display: flex; align-items: center; gap: 0.75rem;
+    margin-bottom: 1.25rem;
+  }
+  .section-label::before {
+    content: ''; display: block;
+    width: 2rem; height: 1px;
+    background: var(--sage-dark);
+  }
+  h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(2.4rem, 4vw, 3.6rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 1rem;
+  }
+  h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.5rem;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+  p { color: var(--muted); line-height: 1.75; }
+
+  /* ── ABOUT ── */
+  #about { background: var(--white); }
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 5rem; align-items: start;
+  }
+  .about-left { position: sticky; top: 7rem; }
+  .about-photo-frame {
+    width: 100%; aspect-ratio: 4/5;
+    background: var(--cream);
+    border: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    position: relative; overflow: hidden;
+    margin-bottom: 1.5rem;
+  }
+  .photo-placeholder {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.7rem; color: var(--muted);
+    letter-spacing: 0.1em; text-align: center;
+    padding: 1rem;
+  }
+  .about-photo-frame::after {
+    content: '';
+    position: absolute; bottom: -1rem; right: -1rem;
+    width: 60%; height: 60%;
+    border: 1px solid var(--border);
+    pointer-events: none;
+  }
+  .about-contact-list { list-style: none; }
+  .about-contact-list li {
+    display: flex; gap: 0.75rem;
+    font-size: 0.85rem; color: var(--muted);
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .about-contact-list li:last-child { border-bottom: none; }
+  .contact-icon {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.7rem; color: var(--sage-dark);
+    min-width: 1.2rem;
+  }
+  .about-right {}
+  .about-lead {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.45rem; line-height: 1.55;
+    color: var(--ink); font-weight: 400;
+    margin-bottom: 1.5rem;
+  }
+  .about-body { margin-bottom: 2rem; }
+  .values-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 1px; background: var(--border);
+    border: 1px solid var(--border);
+    margin-top: 2.5rem;
+  }
+  .value-card {
+    background: var(--white);
+    padding: 1.5rem;
+  }
+  .value-num {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.65rem; color: var(--sage);
+    letter-spacing: 0.1em; margin-bottom: 0.5rem;
+  }
+  .value-title {
+    font-size: 0.95rem; font-weight: 600;
+    color: var(--ink); margin-bottom: 0.35rem;
+  }
+  .value-desc { font-size: 0.82rem; color: var(--muted); }
+
+  /* ── PORTFOLIO ── */
+  #portfolio { background: var(--paper); }
+  .portfolio-intro {
+    max-width: 580px;
+    margin-bottom: 4rem;
+  }
+  .portfolio-intro p { margin-top: 1rem; }
+  .work-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+  }
+  .work-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .work-card:hover { transform: translateY(-3px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); }
+  .work-card.featured {
+    grid-column: span 2;
+  }
+  .work-img {
+    aspect-ratio: 16/9;
+    background: var(--cream);
+    display: flex; align-items: center; justify-content: center;
+    border-bottom: 1px solid var(--border);
+  }
+  .work-card.featured .work-img { aspect-ratio: 21/9; }
+  .work-img-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.65rem; color: var(--muted);
+    letter-spacing: 0.1em; text-align: center; padding: 1rem;
+  }
+  .work-body { padding: 1.25rem 1.5rem 1.5rem; }
+  .work-type {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.62rem; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--sage-dark);
+    margin-bottom: 0.5rem;
+  }
+  .work-body h3 { font-size: 1.1rem; margin-bottom: 0.5rem; }
+  .work-body p { font-size: 0.85rem; }
+  .portfolio-note {
+    background: var(--cream);
+    border: 1px solid var(--border);
+    padding: 1.5rem 2rem;
+    font-size: 0.85rem; color: var(--muted);
+  }
+  .portfolio-note strong { color: var(--ink); }
+
+  /* ── EXPERIENCE ── */
+  #experience { background: var(--ink); }
+  #experience .section-label { color: var(--sage); }
+  #experience .section-label::before { background: var(--sage); }
+  #experience h2 { color: var(--paper); }
+  .exp-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 5rem; align-items: start;
+    margin-top: 3.5rem;
+  }
+  .timeline { display: flex; flex-direction: column; gap: 0; }
+  .timeline-item {
+    display: grid;
+    grid-template-columns: 1.5rem 1fr;
+    gap: 1.5rem;
+    padding-bottom: 2.5rem;
+    position: relative;
+  }
+  .timeline-item:last-child { padding-bottom: 0; }
+  .timeline-spine {
+    display: flex; flex-direction: column; align-items: center;
+  }
+  .timeline-dot {
+    width: 10px; height: 10px; border-radius: 50%;
+    background: var(--sage); flex-shrink: 0;
+    margin-top: 5px;
+  }
+  .timeline-line {
+    flex: 1; width: 1px;
+    background: rgba(122,158,135,0.2);
+    margin-top: 6px;
+  }
+  .timeline-item:last-child .timeline-line { display: none; }
+  .timeline-content {}
+  .timeline-date {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.65rem; letter-spacing: 0.1em;
+    color: var(--sage); text-transform: uppercase;
+    margin-bottom: 0.4rem;
+  }
+  .timeline-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.2rem; color: var(--paper);
+    margin-bottom: 0.2rem;
+  }
+  .timeline-org {
+    font-size: 0.82rem; color: rgba(247,245,240,0.45);
+    margin-bottom: 0.75rem;
+  }
+  .timeline-bullets { list-style: none; }
+  .timeline-bullets li {
+    font-size: 0.85rem;
+    color: rgba(247,245,240,0.6);
+    padding: 0.3rem 0;
+    display: flex; gap: 0.6rem;
+  }
+  .timeline-bullets li::before {
+    content: '—';
+    color: var(--sage);
+    flex-shrink: 0;
+  }
+  .exp-aside {}
+  .exp-stat-block {
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 1.75rem;
+    margin-bottom: 1.25rem;
+  }
+  .stat-big {
+    font-family: 'DM Serif Display', serif;
+    font-size: 3rem; color: var(--warm);
+    line-height: 1;
+    margin-bottom: 0.25rem;
+  }
+  .stat-label {
+    font-size: 0.82rem;
+    color: rgba(247,245,240,0.5);
+  }
+
+  /* ── SKILLS ── */
+  #skills { background: var(--paper); }
+  .skills-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    margin-top: 3.5rem;
+  }
+  .skills-col h3 {
+    font-size: 1rem; font-family: 'Space Mono', monospace;
+    letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--ink); margin-bottom: 1.75rem;
+  }
+  .skill-item {
+    display: flex; align-items: baseline;
+    gap: 1rem;
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .skill-name {
+    font-size: 0.9rem; font-weight: 500;
+    color: var(--ink); flex: 1;
+  }
+  .skill-level {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.65rem; letter-spacing: 0.08em;
+    color: var(--muted); text-transform: uppercase;
+  }
+  .skill-bar-wrap {
+    width: 80px; height: 2px;
+    background: var(--border);
+    flex-shrink: 0;
+  }
+  .skill-bar {
+    height: 100%;
+    background: var(--sage);
+  }
+  .certs-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 3rem;
+  }
+  .cert-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    padding: 1.25rem 1.5rem;
+  }
+  .cert-date {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.62rem; color: var(--sage-dark);
+    letter-spacing: 0.08em; margin-bottom: 0.4rem;
+  }
+  .cert-name { font-size: 0.85rem; font-weight: 500; color: var(--ink); }
+
+  /* ── CONTACT ── */
+  #contact {
+    background: var(--ink);
+    text-align: center;
+  }
+  #contact .section-label { justify-content: center; color: var(--sage); }
+  #contact .section-label::before { background: var(--sage); }
+  #contact h2 { color: var(--paper); max-width: 700px; margin: 0 auto 1rem; }
+  #contact .sub { color: rgba(247,245,240,0.5); max-width: 500px; margin: 0 auto 3rem; }
+  .contact-methods {
+    display: flex; justify-content: center;
+    gap: 1.5rem; flex-wrap: wrap;
+    margin-bottom: 3.5rem;
+  }
+  .contact-method {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 1.5rem 2rem;
+    min-width: 200px;
+    text-decoration: none;
+    transition: background 0.2s, border-color 0.2s;
+    display: block;
+  }
+  .contact-method:hover {
+    background: rgba(122,158,135,0.08);
+    border-color: rgba(122,158,135,0.4);
+  }
+  .cm-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.62rem; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--sage);
+    margin-bottom: 0.5rem;
+  }
+  .cm-value { font-size: 0.9rem; color: var(--paper); }
+  .footer-note {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.68rem; letter-spacing: 0.08em;
+    color: rgba(247,245,240,0.25);
+    border-top: 1px solid rgba(255,255,255,0.07);
+    padding-top: 2.5rem;
+    margin-top: 1rem;
+  }
+
+  /* ── ANIMATIONS ── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+  .reveal-delay-4 { transition-delay: 0.4s; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { display: none; }
+    section { padding: 5rem 1.5rem; }
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero-right { display: none; }
+    .about-grid { grid-template-columns: 1fr; }
+    .about-left { position: static; }
+    .work-grid { grid-template-columns: 1fr; }
+    .work-card.featured { grid-column: span 1; }
+    .exp-layout { grid-template-columns: 1fr; gap: 2.5rem; }
+    .skills-layout { grid-template-columns: 1fr; gap: 3rem; }
+    .certs-grid { grid-template-columns: 1fr; }
+    .values-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#home">DAL</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="nav-cta" href="mailto:dwightlandicho42@gmail.com">Hire Me</a>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+  <div class="hero-bg-text">LANDICHO</div>
+  <div class="hero-grid container">
+    <div class="hero-left">
+      <div class="hero-eyebrow">Virtual Assistant · GoHighLevel Designer</div>
+      <h1>Organized.<br><em>Reliable.</em><br>Remote-Ready.</h1>
+      <p class="hero-desc">
+        I'm Dwight Amiel Landicho — a BS Psychology student and freelance digital professional
+        based in Alaminos, Laguna. I build GoHighLevel sites, manage data, and coordinate
+        programs that actually get delivered.
+      </p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#portfolio">View My Work</a>
+        <a class="btn-secondary" href="#contact">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-card reveal reveal-delay-1">
+        <div class="hero-card-label">Currently Open To</div>
+        <div class="hero-card-value">Remote Freelance Opportunities</div>
+        <div class="hero-tags">
+          <span class="tag">GoHighLevel</span>
+          <span class="tag">VA</span>
+          <span class="tag">Data Work</span>
+        </div>
+      </div>
+      <div class="hero-card reveal reveal-delay-2">
+        <div class="hero-card-label">Based In</div>
+        <div class="hero-card-value">Alaminos, Laguna, Philippines</div>
+      </div>
+      <div class="hero-card reveal reveal-delay-3">
+        <div class="hero-card-label">Education</div>
+        <div class="hero-card-value">BS Psychology · PLSP · Expected 2026</div>
+      </div>
+      <div class="hero-status reveal reveal-delay-4">
+        <span class="status-dot"></span>
+        Available for new projects
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-left reveal">
+        <div class="about-photo-frame">
+          <div class="photo-placeholder">YOUR PHOTO<br>HERE</div>
+        </div>
+        <ul class="about-contact-list">
+          <li><span class="contact-icon">@</span> dwightlandicho42@gmail.com</li>
+          <li><span class="contact-icon">#</span> 0991-823-4357</li>
+          <li><span class="contact-icon">📍</span> Alaminos, Laguna</li>
+          <li><span class="contact-icon">↗</span> Available Remote</li>
+        </ul>
+      </div>
+      <div class="about-right">
+        <div class="section-label reveal">About Me</div>
+        <h2 class="reveal">A digital professional who shows his work.</h2>
+        <p class="about-lead reveal">
+          I'm a fourth-year BS Psychology student with real, verifiable experience in GoHighLevel design,
+          data management, and event coordination.
+        </p>
+        <div class="about-body">
+          <p class="reveal">
+            This portfolio documents actual projects — websites and funnels I built from brief to handoff,
+            data I encoded and verified for a government employment program, and events I supported as
+            Technical Officer for hundreds of student participants. No padding. No inflated claims.
+          </p>
+          <br>
+          <p class="reveal">
+            My psychology background isn't just an academic credential. It shapes how I communicate with
+            clients, read situations before reacting, and think about the people on the other side of every
+            deliverable. It explains the consistent mental health program involvement since 2022 — these
+            are an extension of the same values I bring to professional work.
+          </p>
+        </div>
+        <div class="values-grid reveal">
+          <div class="value-card">
+            <div class="value-num">01</div>
+            <div class="value-title">Independent</div>
+            <div class="value-desc">Self-managed projects with minimal supervision needed.</div>
+          </div>
+          <div class="value-card">
+            <div class="value-num">02</div>
+            <div class="value-title">Organized</div>
+            <div class="value-desc">Accurate documentation and consistent record-keeping.</div>
+          </div>
+          <div class="value-card">
+            <div class="value-num">03</div>
+            <div class="value-title">Communicative</div>
+            <div class="value-desc">Clear updates with clients, faculty, and government staff.</div>
+          </div>
+          <div class="value-card">
+            <div class="value-num">04</div>
+            <div class="value-title">Confidential</div>
+            <div class="value-desc">Handled sensitive respondent data for a government program.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="container">
+    <div class="portfolio-intro">
+      <div class="section-label reveal">Portfolio</div>
+      <h2 class="reveal">Work delivered from brief to handoff.</h2>
+      <p class="reveal">
+        Each project below represents real work — client websites, lead generation funnels, and
+        event coordination outputs. Screenshots can be added when available.
+      </p>
+    </div>
+    <div class="work-grid">
+      <div class="work-card featured reveal">
+        <div class="work-img">
+          <div class="work-img-label">[ Website Project Screenshot ]<br>Replace with actual GHL screenshot</div>
+        </div>
+        <div class="work-body">
+          <div class="work-type">GoHighLevel · Website Design</div>
+          <h3>Client Website — GoHighLevel</h3>
+          <p>Full-lifecycle website build: brief intake, design and build in GHL, revision cycle, and final delivery with documentation. Tailored to client goals and target audience.</p>
+        </div>
+      </div>
+      <div class="work-card reveal reveal-delay-1">
+        <div class="work-img">
+          <div class="work-img-label">[ Funnel Screenshot ]</div>
+        </div>
+        <div class="work-body">
+          <div class="work-type">GoHighLevel · Lead Generation</div>
+          <h3>Lead Generation Funnel</h3>
+          <p>Opt-in funnel with form design and client-ready digital assets built for engagement and conversion.</p>
+        </div>
+      </div>
+      <div class="work-card reveal">
+        <div class="work-img">
+          <div class="work-img-label">[ Landing Page Screenshot ]</div>
+        </div>
+        <div class="work-body">
+          <div class="work-type">GoHighLevel · Landing Page</div>
+          <h3>Landing Page</h3>
+          <p>Single-page design focused on a clear call-to-action, built and handed off with documentation.</p>
+        </div>
+      </div>
+      <div class="work-card reveal reveal-delay-1">
+        <div class="work-img" style="background: #0F1117;">
+          <div class="work-img-label" style="color: rgba(122,158,135,0.7);">[ Event Documentation ]</div>
+        </div>
+        <div class="work-body">
+          <div class="work-type">Technical Officer · PLSP · June 2025</div>
+          <h3>Career Pathways Seminar</h3>
+          <p>Managed technical setup, real-time support, and post-event report compilation. Outcome: seamless delivery with zero disruptions.</p>
+        </div>
+      </div>
+      <div class="work-card reveal reveal-delay-2">
+        <div class="work-img" style="background: #0F1117;">
+          <div class="work-img-label" style="color: rgba(122,158,135,0.7);">[ SPES Data Work ]</div>
+        </div>
+        <div class="work-body">
+          <div class="work-type">Data Management · SPES · 2024 & 2025</div>
+          <h3>SPES Government Program Data</h3>
+          <p>Survey administration, Excel data encoding and verification, and confidential record-keeping for the Special Program for Employment of Students.</p>
+        </div>
+      </div>
+    </div>
+    <div class="portfolio-note reveal">
+      <strong>A note on screenshots:</strong> GoHighLevel project visuals will be added as they become available.
+      The work above is real — the documentation exists; the screenshots are placeholders until they can be properly captured.
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <div class="section-label reveal">Experience</div>
+    <h2 class="reveal" style="color: var(--paper); max-width: 600px;">
+      Consistent output since 2022.
+    </h2>
+    <div class="exp-layout">
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-spine">
+            <div class="timeline-dot"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-date">Freelance · Ongoing</div>
+            <div class="timeline-title">GoHighLevel Designer & Virtual Assistant</div>
+            <div class="timeline-org">Remote · Independent</div>
+            <ul class="timeline-bullets">
+              <li>Build websites and lead generation funnels tailored to client goals</li>
+              <li>Manage full project lifecycle from brief intake to final delivery</li>
+              <li>Create client-ready digital assets with clear documentation on handoff</li>
+              <li>Incorporate client feedback through structured revision cycles</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-spine">
+            <div class="timeline-dot"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-date">June 9, 2025</div>
+            <div class="timeline-title">Technical Officer</div>
+            <div class="timeline-org">Career Pathways & Job-Hunting Seminar · PLSP</div>
+            <ul class="timeline-bullets">
+              <li>Managed all technical systems setup and configuration before the event</li>
+              <li>Provided real-time troubleshooting support throughout the seminar</li>
+              <li>Maintained live documentation for accuracy during the event</li>
+              <li>Compiled and submitted the post-event report with full documentation</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-spine">
+            <div class="timeline-dot"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-date">2024 & 2025</div>
+            <div class="timeline-title">Data Management — SPES Program</div>
+            <div class="timeline-org">Special Program for Employment of Students · Government</div>
+            <ul class="timeline-bullets">
+              <li>Coordinated respondent outreach and structured data collection</li>
+              <li>Processed and verified datasets in Excel and Word for official records</li>
+              <li>Maintained confidentiality standards appropriate for a government program</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-spine">
+            <div class="timeline-dot"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-date">Oct 2022 – Present</div>
+            <div class="timeline-title">Executive & Technical Committee Member</div>
+            <div class="timeline-org">PLSP Center for Mental Health</div>
+            <ul class="timeline-bullets">
+              <li>Coordinated logistics across multiple committees for 4+ programs per year</li>
+              <li>Managed technical setup and live event support for hundreds of student participants</li>
+              <li>Ensured documentation and deliverables completed on schedule each cycle</li>
+              <li>Maintained cross-committee alignment on milestones and workstreams</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-spine">
+            <div class="timeline-dot"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-date">2022</div>
+            <div class="timeline-title">Volunteer — Community Outreach</div>
+            <div class="timeline-org">PUNLA Community Outreach Program</div>
+            <ul class="timeline-bullets">
+              <li>Delivered psychosocial support activities in underserved communities</li>
+              <li>Applied active listening and community facilitation skills to engage participants</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="exp-aside">
+        <div class="exp-stat-block reveal">
+          <div class="stat-big">4+</div>
+          <div class="stat-label">Programs coordinated per year since 2022</div>
+        </div>
+        <div class="exp-stat-block reveal reveal-delay-1">
+          <div class="stat-big">3+</div>
+          <div class="stat-label">Years of continuous committee involvement</div>
+        </div>
+        <div class="exp-stat-block reveal reveal-delay-2">
+          <div class="stat-big">2</div>
+          <div class="stat-label">SPES data program cycles completed (2024 & 2025)</div>
+        </div>
+        <div class="exp-stat-block reveal reveal-delay-3">
+          <div class="stat-big">8</div>
+          <div class="stat-label">Professional certifications earned</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <div class="section-label reveal">Skills & Tools</div>
+    <h2 class="reveal">What I bring to every project.</h2>
+    <div class="skills-layout">
+      <div class="skills-col reveal">
+        <h3>Technical Skills</h3>
+        <div class="skill-item">
+          <span class="skill-name">GoHighLevel — Website & Funnel Design</span>
+          <span class="skill-bar-wrap"><span class="skill-bar" style="width:90%"></span></span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Microsoft Excel — Data Encoding & Verification</span>
+          <span class="skill-bar-wrap"><span class="skill-bar" style="width:85%"></span></span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Microsoft Word — Reports & Documentation</span>
+          <span class="skill-bar-wrap"><span class="skill-bar" style="width:85%"></span></span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">PowerPoint — Presentations & Materials</span>
+          <span class="skill-bar-wrap"><span class="skill-bar" style="width:80%"></span></span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Google Workspace — Async Remote Collaboration</span>
+          <span class="skill-bar-wrap"><span class="skill-bar" style="width:80%"></span></span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Zoom — Virtual Events & Meetings</span>
+          <span class="skill-bar-wrap"><span class="skill-bar" style="width:80%"></span></span>
+        </div>
+      </div>
+      <div class="skills-col reveal reveal-delay-1">
+        <h3>Core Competencies</h3>
+        <div class="skill-item">
+          <span class="skill-name">Project Coordination</span>
+          <span class="skill-level">Multi-stakeholder</span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Data Management</span>
+          <span class="skill-level">Survey · Encoding · Verification</span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Documentation</span>
+          <span class="skill-level">Accurate · Thorough</span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Independent Work</span>
+          <span class="skill-level">Self-managed</span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Client Communication</span>
+          <span class="skill-level">Diverse Stakeholders</span>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Psychosocial Support</span>
+          <span class="skill-level">Community · Outreach</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-label reveal" style="margin-top: 4rem;">Certifications</div>
+    <div class="certs-grid">
+      <div class="cert-card reveal">
+        <div class="cert-date">Nov 2024</div>
+        <div class="cert-name">Psychological First Aid Training</div>
+      </div>
+      <div class="cert-card reveal reveal-delay-1">
+        <div class="cert-date">Mar 2025</div>
+        <div class="cert-name">Psychological First Aid Training — Second Cycle</div>
+      </div>
+      <div class="cert-card reveal reveal-delay-2">
+        <div class="cert-date">Dec 2024</div>
+        <div class="cert-name">Upskilling Psychosocial Skills: Mental Health First Aid</div>
+      </div>
+      <div class="cert-card reveal reveal-delay-3">
+        <div class="cert-date">Jul 2025</div>
+        <div class="cert-name">Orientation / Introduction to Basic First Aid</div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-date">Oct 2022</div>
+        <div class="cert-name">Capacity Building: Technicalities of Online Events</div>
+      </div>
+      <div class="cert-card reveal reveal-delay-1">
+        <div class="cert-date">2022–23</div>
+        <div class="cert-name">Defense and Coping Mechanism 101</div>
+      </div>
+      <div class="cert-card reveal reveal-delay-2">
+        <div class="cert-date">2022–23</div>
+        <div class="cert-name">Break the Stigma</div>
+      </div>
+      <div class="cert-card reveal reveal-delay-3">
+        <div class="cert-date">2022–23</div>
+        <div class="cert-name">The Green-Eyed Monster</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-label reveal">Contact</div>
+    <h2 class="reveal">Let's work together.</h2>
+    <p class="sub reveal">
+      I'm currently open to remote freelance opportunities. If you have a GoHighLevel project, need data work done accurately, or want a reliable virtual assistant — reach out.
+    </p>
+    <div class="contact-methods">
+      <a class="contact-method reveal" href="mailto:dwightlandicho42@gmail.com">
+        <div class="cm-label">Email</div>
+        <div class="cm-value">dwightlandicho42@gmail.com</div>
+      </a>
+      <a class="contact-method reveal reveal-delay-1" href="tel:+639918234357">
+        <div class="cm-label">Phone / Viber / WhatsApp</div>
+        <div class="cm-value">0991-823-4357</div>
+      </a>
+      <div class="contact-method reveal reveal-delay-2">
+        <div class="cm-label">Location</div>
+        <div class="cm-value">Alaminos, Laguna, PH</div>
+      </div>
+    </div>
+    <div class="footer-note">
+      © 2025 Dwight Amiel P. Landicho &nbsp;·&nbsp; Virtual Assistant · GoHighLevel Designer · Data Management &nbsp;·&nbsp; Available Remote
+    </div>
+  </div>
+</section>
+
+<script>
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  reveals.forEach(el => observer.observe(el));
+
+  // Trigger hero reveals immediately
+  window.addEventListener('load', () => {
+    document.querySelectorAll('#home .reveal').forEach(el => {
+      setTimeout(() => el.classList.add('visible'), parseInt(getComputedStyle(el).transitionDelay) * 1000 + 300);
+    });
+  });
+
+  // Smooth active nav highlight
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 200) current = s.id;
+    });
+    navLinks.forEach(a => {
+      a.style.color = a.getAttribute('href') === '#' + current ? 'var(--ink)' : '';
+    });
+  });
+</script>
+</body>
+</html>
